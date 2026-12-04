@@ -29,9 +29,12 @@ C:\moonfin\terfin        <- this repo (holds builds + this script)
 ## How to trigger a build (manual)
 ```powershell
 cd C:\moonfin\terfin\scripts
-.\build-windows-local.ps1
+.\build-windows-local.ps1 -Notes "What changed in this build"
 ```
-It will: `git pull` core-client → build the installer locally → copy it into `terfin\windows\` → commit + push `terfin`. ~5–10 min first time.
+`-Notes` is **required** — every build records proper release notes per version.
+It will: `git pull` core-client → build the installer locally → copy it into `terfin\windows\` →
+update `updates.json` (the manifest apps check) + prepend your notes to `CHANGELOG.md` → commit + push `terfin`.
+~5–10 min first time.
 
 ### Flags
 - `-NoPush` — build + copy, don't push (try it out first).
