@@ -2,10 +2,10 @@
   "schema": 1,
   "updatedAt": null,
   "platforms": {
-    "windows":    { "version": null, "file": null, "date": null, "notes": null },
-    "lgtv-webos": { "version": null, "file": null, "date": null, "notes": null },
-    "android":    { "version": null, "file": null, "date": null, "notes": null },
-    "ios":        { "version": null, "file": null, "date": null, "notes": null },
-    "web":        { "version": null, "file": null, "date": null, "notes": null }
+    "windows":    { "version": null, "file": null, "sha256": null, "date": null, "notes": null },
+    "lgtv-webos": { "version": null, "file": null, "sha256": null, "date": null, "notes": null },
+    "android":    { "version": null, "file": null, "sha256": null, "date": null, "notes": null },
+    "ios":        { "version": null, "file": null, "sha256": null, "date": null, "notes": null },
+    "web":        { "version": null, "file": null, "sha256": null, "date": null, "notes": null }
   }
 }

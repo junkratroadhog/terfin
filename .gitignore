@@ -1,0 +1,2 @@
+# Build/publish run logs — local to each build machine, not distribution artifacts.
+scripts/logs/

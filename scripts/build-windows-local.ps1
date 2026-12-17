@@ -38,8 +38,15 @@ if (-not (Test-Path $CoreClient)) { throw "core-client not found at '$CoreClient
 $CoreClient = (Resolve-Path $CoreClient).Path
 if (-not (Test-Path (Join-Path $CoreClient 'build-windows.ps1'))) { throw "build-windows.ps1 not found in $CoreClient." }
 
+# LOGGED + UNATTENDED: transcript the whole run to scripts/logs so you can read it afterward instead of
+# watching the build. One log per run.
+$LogDir = Join-Path $PSScriptRoot 'logs'
+New-Item -ItemType Directory -Force -Path $LogDir | Out-Null
+$LogFile = Join-Path $LogDir ("windows-build-{0}.log" -f (Get-Date -Format 'yyyyMMddTHHmmssZ'))
+try { Start-Transcript -Path $LogFile -Force | Out-Null } catch {}
+
 Write-Host "== Moonfin LOCAL Windows build (no cloud) ==" -ForegroundColor Cyan
-Write-Host "   core-client : $CoreClient`n   terfin      : $Terfin`n   arch        : $Architecture`n"
+Write-Host "   core-client : $CoreClient`n   terfin      : $Terfin`n   arch        : $Architecture`n   log         : $LogFile`n"
 
 # 1) refresh source
 if (-not $NoPull) { Write-Host "[1/5] git pull core-client..." -ForegroundColor Yellow; git -C $CoreClient pull --ff-only }
@@ -60,27 +67,45 @@ Write-Host "[3/5] copied $($exe.Name) (v$version) -> $dest" -ForegroundColor Gre
 
 # 4) update the update-check manifest + changelog (proper notes per version)
 $today = Get-Date -Format 'yyyy-MM-dd'
+# Integrity hash the app verifies before installing (terfin is no-auth LAN HTTP).
+$sha256 = (Get-FileHash -Path (Join-Path $dest $exe.Name) -Algorithm SHA256).Hash.ToLower()
 $manifestPath = Join-Path $Terfin 'updates.json'
 $m = Get-Content $manifestPath -Raw | ConvertFrom-Json
 $m.updatedAt = $today
 $m.platforms.windows.version = $version
 $m.platforms.windows.file    = "windows/$($exe.Name)"
+$m.platforms.windows.sha256  = $sha256
 $m.platforms.windows.date    = $today
 $m.platforms.windows.notes   = $Notes
 ($m | ConvertTo-Json -Depth 10) | Set-Content $manifestPath -Encoding UTF8
 
 $changelogPath = Join-Path $Terfin 'CHANGELOG.md'
 $marker = '<!-- NEW ENTRIES ARE PREPENDED BELOW THIS LINE -->'
-$entry  = "`n## windows v$version — $today`n`n$Notes`n"
+$header = "## windows v$version"
 $cl = Get-Content $changelogPath -Raw
-$cl = $cl -replace [regex]::Escape($marker), "$marker`n$entry"
-Set-Content $changelogPath $cl -Encoding UTF8
+# Idempotent: only prepend if this version's entry isn't already present (re-runs don't duplicate).
+if ($cl -match [regex]::Escape($marker) -and $cl -notmatch [regex]::Escape("$header ")) {
+  $entry = "`n$header — $today`n`n$Notes`n"
+  $cl = $cl -replace [regex]::Escape($marker), "$marker`n$entry"
+  Set-Content $changelogPath $cl -Encoding UTF8
+}
 Write-Host "[4/5] updated updates.json + CHANGELOG.md (windows v$version)" -ForegroundColor Green
 
 # 5) publish
-if ($NoPush) { Write-Host "[5/5] -NoPush: manifest + installer staged locally, not pushed." -ForegroundColor Yellow; return }
+if ($NoPush) {
+  Write-Host "[5/5] -NoPush: manifest + installer staged locally, not pushed." -ForegroundColor Yellow
+  try { Stop-Transcript | Out-Null } catch {}
+  return
+}
 Write-Host "[5/5] committing + pushing terfin..." -ForegroundColor Yellow
 git -C $Terfin add "windows/$($exe.Name)" updates.json CHANGELOG.md
-git -C $Terfin commit -m "windows v$version — $Notes"
-git -C $Terfin push
-Write-Host "`nDone. windows v$version published to terfin (installer + notes + manifest)." -ForegroundColor Cyan
+# Idempotent: only commit/push when something actually changed (re-running the same build is a no-op).
+git -C $Terfin diff --cached --quiet
+if ($LASTEXITCODE -ne 0) {
+  git -C $Terfin commit -m "windows v$version — $Notes"
+  git -C $Terfin push
+  Write-Host "`nDone. windows v$version published to terfin (installer + notes + manifest)." -ForegroundColor Cyan
+} else {
+  Write-Host "`nNothing changed — windows v$version already published (idempotent no-op)." -ForegroundColor Cyan
+}
+try { Stop-Transcript | Out-Null } catch {}
