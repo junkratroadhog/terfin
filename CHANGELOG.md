@@ -5,6 +5,11 @@ Each build run **prepends** its entry here and updates `updates.json` (the manif
 
 <!-- NEW ENTRIES ARE PREPENDED BELOW THIS LINE -->
 
+## android v3.0.5 — 2026-12-19
+
+mobile Discover tab opens Terfin
+
+
 ## android v3.0.4 — 2026-12-19
 
 single updater (our repo, one-click); Terfin; android release signing
