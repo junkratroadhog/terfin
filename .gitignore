@@ -5,3 +5,6 @@ scripts/logs/
 # and served from terfin-webroot/android/ on the LAN (:8101); only updates.json tracks them.
 android/*.apk
 android/*.aab
+
+# Windows installers are published as GitHub Release assets, not committed.
+windows/*.exe
