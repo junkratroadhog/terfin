@@ -18,7 +18,7 @@
     },
     "android": {
       "version": "3.0.1",
-      "file": "android/Moonfin_Android_v3.0.1.apk",
+      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.1/Moonfin_Android_v3.0.1.apk",
       "sha256": "9e4cd9f740fc4305daa16c00d9a949726d424c38206b96922973f62eca507373",
       "date": "2026-12-19",
       "notes": "v3.0.1 self-update test"
