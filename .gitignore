@@ -1,2 +1,7 @@
 # Build/publish run logs — local to each build machine, not distribution artifacts.
 scripts/logs/
+
+# Android APKs exceed GitHub's 100 MB git limit, so they are NOT committed. They are built on quantum
+# and served from terfin-webroot/android/ on the LAN (:8101); only updates.json tracks them.
+android/*.apk
+android/*.aab
