@@ -3,11 +3,11 @@
   "updatedAt": "2026-12-19",
   "platforms": {
     "windows": {
-      "version": null,
-      "file": null,
-      "sha256": null,
-      "date": null,
-      "notes": null
+      "version": "3.0.1",
+      "file": "windows/Moonfin_Windows_v3.0.1.exe",
+      "sha256": "2de63af51d4d7709e1ed70a76c5bd8721dbb56e18715f48e1216277e0aef740f",
+      "date": "2026-12-19",
+      "notes": "v3.0.1 self-update test"
     },
     "lgtv-webos": {
       "version": null,
