@@ -4,3 +4,8 @@ Per‑version release notes for every platform build published to terfin, newest
 Each build run **prepends** its entry here and updates `updates.json` (the manifest apps check for updates).
 
 <!-- NEW ENTRIES ARE PREPENDED BELOW THIS LINE -->
+
+## android v3.0.0 — 2026-12-19
+
+in-app self-updater + android build
+
