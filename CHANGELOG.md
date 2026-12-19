@@ -5,6 +5,11 @@ Each build run **prepends** its entry here and updates `updates.json` (the manif
 
 <!-- NEW ENTRIES ARE PREPENDED BELOW THIS LINE -->
 
+## android v3.0.2 — 2026-12-19
+
+test one-command release
+
+
 ## windows v3.0.1 — 2026-12-19
 
 v3.0.1 self-update test

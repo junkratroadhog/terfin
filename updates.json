@@ -17,11 +17,11 @@
       "notes": null
     },
     "android": {
-      "version": "3.0.1",
-      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.1/Moonfin_Android_v3.0.1.apk",
-      "sha256": "9e4cd9f740fc4305daa16c00d9a949726d424c38206b96922973f62eca507373",
+      "version": "3.0.2",
+      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.2/Moonfin_Android_v3.0.2.apk",
+      "sha256": "46dbd2d7c4f6f773743e64bbb61a42db595ce95ac082eb4c1e8d8dc43b5b90c4",
       "date": "2026-12-19",
-      "notes": "v3.0.1 self-update test"
+      "notes": "test one-command release"
     },
     "ios": {
       "version": null,
