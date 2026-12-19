@@ -3,11 +3,11 @@
   "updatedAt": "2026-12-19",
   "platforms": {
     "windows": {
-      "version": "3.0.4",
-      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.4/Moonfin_Windows_v3.0.4.exe",
-      "sha256": "fc1974c8617d4d2db89b684f909a0cf77bb2b37529820b0658fc585cad99f126",
+      "version": "3.0.5",
+      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.5/Moonfin_Windows_v3.0.5.exe",
+      "sha256": "aca9218e14d70586d9d32f6e1f2966560af51df6d12b451dcd6afa19039e64a8",
       "date": "2026-12-19",
-      "notes": "chore: release v3.0.4 \u2014 single updater (our repo, one-click); Terfin; android release signing"
+      "notes": "chore: release v3.0.5 \u2014 mobile Discover tab opens Terfin"
     },
     "lgtv-webos": {
       "version": null,
