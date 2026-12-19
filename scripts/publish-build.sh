@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
-# publish-build.sh — publish a finished Moonfin build to terfin (non-Windows platforms).
+# publish-build.sh — publish a finished Moonfin build to terfin (any platform).
 #
-# Equivalent of build-windows-local.ps1 for Android / iOS / webOS / web: run on the machine that produced
-# the artifact. Copies the file into the platform folder, records version + sha256 + notes in updates.json
+# Run on the machine (or CI job) that produced the artifact — windows / android / ios / webos / web.
+# (build-windows-local.ps1 is the local-Win11 convenience wrapper; CI uses this directly.)
+# Copies the file into the platform folder, records version + sha256 + notes in updates.json
 # (the manifest the app checks), prepends a CHANGELOG entry, and commits + pushes terfin.
 #
 # IDEMPOTENT: re-running with the same inputs is a no-op (updates.json is rewritten in place, the CHANGELOG
@@ -26,8 +27,8 @@ exec > >(tee -a "$LOG") 2>&1
 echo "== publish-build $(date -u +%FT%TZ) =="
 trap 'rc=$?; echo "== exit $rc (log: $LOG) =="; exit $rc' EXIT
 
-case "$PLATFORM" in android|ios|lgtv-webos|web) ;; *)
-  echo "ERROR: platform must be one of: android ios lgtv-webos web" >&2; exit 2 ;; esac
+case "$PLATFORM" in windows|android|ios|lgtv-webos|web) ;; *)
+  echo "ERROR: platform must be one of: windows android ios lgtv-webos web" >&2; exit 2 ;; esac
 [ -n "$ARTIFACT" ] && [ -f "$ARTIFACT" ] || { echo "ERROR: artifact not found: $ARTIFACT" >&2; exit 2; }
 [ -n "$VERSION" ] || { echo "ERROR: version required" >&2; exit 2; }
 [ -n "$NOTES" ]   || { echo "ERROR: notes required (no silent builds)" >&2; exit 2; }
