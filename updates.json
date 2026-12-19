@@ -3,11 +3,11 @@
   "updatedAt": "2026-12-19",
   "platforms": {
     "windows": {
-      "version": "3.0.1",
-      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.1/Moonfin_Windows_v3.0.1.exe",
-      "sha256": "2de63af51d4d7709e1ed70a76c5bd8721dbb56e18715f48e1216277e0aef740f",
+      "version": "3.0.2",
+      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.2/Moonfin_Windows_v3.0.2.exe",
+      "sha256": "6f62ce1002c37ae6600e1491804464bbdf2f22a86ab7698978b99831c42e027c",
       "date": "2026-12-19",
-      "notes": "v3.0.1 self-update test"
+      "notes": "chore: release v3.0.2 \u2014 test one-command release"
     },
     "lgtv-webos": {
       "version": null,
