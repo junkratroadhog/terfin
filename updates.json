@@ -17,11 +17,11 @@
       "notes": null
     },
     "android": {
-      "version": "3.0.0",
-      "file": "android/Moonfin_Android_v3.0.0.apk",
-      "sha256": "93650f61e955c43ceeac2eb99cb6a69bab7c1bd3af748cab368819695430a379",
+      "version": "3.0.1",
+      "file": "android/Moonfin_Android_v3.0.1.apk",
+      "sha256": "9e4cd9f740fc4305daa16c00d9a949726d424c38206b96922973f62eca507373",
       "date": "2026-12-19",
-      "notes": "in-app self-updater + android build"
+      "notes": "v3.0.1 self-update test"
     },
     "ios": {
       "version": null,
