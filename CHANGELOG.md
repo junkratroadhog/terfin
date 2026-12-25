@@ -5,6 +5,11 @@ Each build run **prepends** its entry here and updates `updates.json` (the manif
 
 <!-- NEW ENTRIES ARE PREPENDED BELOW THIS LINE -->
 
+## android v3.0.6 — 2026-12-25
+
+Storage Manager (attach local/NAS/cloud), smart search + movie ratings (TMDB/IMDb/OMDb), regional & picker rating badges, discover auto-retry
+
+
 ## android v3.0.5 — 2026-12-19
 
 mobile Discover tab opens Terfin

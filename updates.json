@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-25",
   "platforms": {
     "windows": {
       "version": "3.0.5",
@@ -17,11 +17,11 @@
       "notes": null
     },
     "android": {
-      "version": "3.0.5",
-      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.5/Moonfin_Android_v3.0.5.apk",
-      "sha256": "84049997e308eaba1672ce81bc4f0f335dd7e85ca4def6332d4141685f575962",
-      "date": "2026-12-19",
-      "notes": "mobile Discover tab opens Terfin"
+      "version": "3.0.6",
+      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.6/Moonfin_Android_v3.0.6.apk",
+      "sha256": "4436417c9c11688f929ca1b37e3f34c34896cb45eb734bc840affb12d79bc450",
+      "date": "2026-12-25",
+      "notes": "Storage Manager (attach local/NAS/cloud), smart search + movie ratings (TMDB/IMDb/OMDb), regional & picker rating badges, discover auto-retry"
     },
     "ios": {
       "version": null,
