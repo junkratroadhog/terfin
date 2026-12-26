@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "platforms": {
     "windows": {
-      "version": "3.0.5",
-      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.5/Moonfin_Windows_v3.0.5.exe",
-      "sha256": "aca9218e14d70586d9d32f6e1f2966560af51df6d12b451dcd6afa19039e64a8",
-      "date": "2026-12-19",
-      "notes": "chore: release v3.0.5 \u2014 mobile Discover tab opens Terfin"
+      "version": "3.0.6",
+      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.6/Moonfin_Windows_v3.0.6.exe",
+      "sha256": "ea8278b0bd88a4979109fd458c0e8cd80480e2865623e72501812fdf2aa2bb14",
+      "date": "2026-12-26",
+      "notes": "chore: release v3.0.6 \u2014 Storage Manager (attach local/NAS/cloud), smart search + movie ratings (TMDB/IMDb/OMDb), regional & picker rating badges, discover auto-retry"
     },
     "lgtv-webos": {
       "version": null,
