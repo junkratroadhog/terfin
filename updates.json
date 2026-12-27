@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "platforms": {
     "windows": {
       "version": "3.0.6",
@@ -17,11 +17,11 @@
       "notes": null
     },
     "android": {
-      "version": "3.0.6",
-      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.6/Moonfin_Android_v3.0.6.apk",
-      "sha256": "4436417c9c11688f929ca1b37e3f34c34896cb45eb734bc840affb12d79bc450",
-      "date": "2026-12-25",
-      "notes": "Storage Manager (attach local/NAS/cloud), smart search + movie ratings (TMDB/IMDb/OMDb), regional & picker rating badges, discover auto-retry"
+      "version": "3.0.7",
+      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.7/Moonfin_Android_v3.0.7.apk",
+      "sha256": "2e94cebdea12c96112731a6c5ffe9651288f2f39beedf7cba07c9d9be29b22e5",
+      "date": "2026-12-27",
+      "notes": "UHD-style 4K/1080p/720p quality badges app-wide (gold/silver/bronze); IMDb rating fallback for near-full ratings coverage"
     },
     "ios": {
       "version": null,
