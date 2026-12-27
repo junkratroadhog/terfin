@@ -3,11 +3,11 @@
   "updatedAt": "2026-12-27",
   "platforms": {
     "windows": {
-      "version": "3.0.6",
-      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.6/Moonfin_Windows_v3.0.6.exe",
-      "sha256": "ea8278b0bd88a4979109fd458c0e8cd80480e2865623e72501812fdf2aa2bb14",
-      "date": "2026-12-26",
-      "notes": "chore: release v3.0.6 \u2014 Storage Manager (attach local/NAS/cloud), smart search + movie ratings (TMDB/IMDb/OMDb), regional & picker rating badges, discover auto-retry"
+      "version": "3.0.7",
+      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.7/Moonfin_Windows_v3.0.7.exe",
+      "sha256": "5c996e6fd65b47bc066c3fd9f2bea0ce84e61a962171fc376e7c6c4c018e7779",
+      "date": "2026-12-27",
+      "notes": "chore: release v3.0.7 \u2014 UHD-style 4K/1080p/720p quality badges app-wide (gold/silver/bronze); IMDb rating fallback for near-full ratings coverage"
     },
     "lgtv-webos": {
       "version": null,
