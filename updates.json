@@ -3,11 +3,11 @@
   "updatedAt": "2026-12-28",
   "platforms": {
     "windows": {
-      "version": "3.0.7",
-      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.7/Moonfin_Windows_v3.0.7.exe",
-      "sha256": "5c996e6fd65b47bc066c3fd9f2bea0ce84e61a962171fc376e7c6c4c018e7779",
-      "date": "2026-12-27",
-      "notes": "chore: release v3.0.7 \u2014 UHD-style 4K/1080p/720p quality badges app-wide (gold/silver/bronze); IMDb rating fallback for near-full ratings coverage"
+      "version": "3.0.8",
+      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.8/Moonfin_Windows_v3.0.8.exe",
+      "sha256": "86f237456af4ab26a06f9bd2dd83a5839a01e80768eef188319a00287da6a23c",
+      "date": "2026-12-28",
+      "notes": "chore: release v3.0.8 \u2014 Picker polish: smooth Download\u2192Cancel pill morph, arrow-only download animation, instant Cancel\u2192Download. Backend (live): universal Content ID identity across components, IMDb-preferred ratings, orphaned-download rescue + Delete cleanup."
     },
     "lgtv-webos": {
       "version": null,
