@@ -5,6 +5,11 @@ Each build run **prepends** its entry here and updates `updates.json` (the manif
 
 <!-- NEW ENTRIES ARE PREPENDED BELOW THIS LINE -->
 
+## android v3.0.8 — 2026-12-28
+
+Picker polish: smooth Download→Cancel pill morph, arrow-only download animation, instant Cancel→Download. Backend (live): universal Content ID identity across components, IMDb-preferred ratings, orphaned-download rescue + Delete cleanup.
+
+
 ## android v3.0.7 — 2026-12-27
 
 UHD-style 4K/1080p/720p quality badges app-wide (gold/silver/bronze); IMDb rating fallback for near-full ratings coverage

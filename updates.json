@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "platforms": {
     "windows": {
       "version": "3.0.7",
@@ -17,11 +17,11 @@
       "notes": null
     },
     "android": {
-      "version": "3.0.7",
-      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.7/Moonfin_Android_v3.0.7.apk",
-      "sha256": "2e94cebdea12c96112731a6c5ffe9651288f2f39beedf7cba07c9d9be29b22e5",
-      "date": "2026-12-27",
-      "notes": "UHD-style 4K/1080p/720p quality badges app-wide (gold/silver/bronze); IMDb rating fallback for near-full ratings coverage"
+      "version": "3.0.8",
+      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.8/Moonfin_Android_v3.0.8.apk",
+      "sha256": "0bd29736c772f7955ea62836c0eedb728fc7d4178caf9c61ed639be4c0958aee",
+      "date": "2026-12-28",
+      "notes": "Picker polish: smooth Download\u2192Cancel pill morph, arrow-only download animation, instant Cancel\u2192Download. Backend (live): universal Content ID identity across components, IMDb-preferred ratings, orphaned-download rescue + Delete cleanup."
     },
     "ios": {
       "version": null,
