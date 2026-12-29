@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "platforms": {
     "windows": {
       "version": "3.0.8",
@@ -17,11 +17,11 @@
       "notes": null
     },
     "android": {
-      "version": "3.0.8",
-      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.8/Moonfin_Android_v3.0.8.apk",
-      "sha256": "0bd29736c772f7955ea62836c0eedb728fc7d4178caf9c61ed639be4c0958aee",
-      "date": "2026-12-28",
-      "notes": "Picker polish: smooth Download\u2192Cancel pill morph, arrow-only download animation, instant Cancel\u2192Download. Backend (live): universal Content ID identity across components, IMDb-preferred ratings, orphaned-download rescue + Delete cleanup."
+      "version": "3.0.9",
+      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.9/Moonfin_Android_v3.0.9.apk",
+      "sha256": "e6ac30d40054f713960cd43fc9bff0c8ac76a87f781374df0df90bdc90184f42",
+      "date": "2026-12-29",
+      "notes": "Update prompt is now a modal popup on launch (Android/Windows) instead of an easy-to-miss 7s banner \u2014 Download / release notes / Later."
     },
     "ios": {
       "version": null,

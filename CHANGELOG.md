@@ -5,6 +5,11 @@ Each build run **prepends** its entry here and updates `updates.json` (the manif
 
 <!-- NEW ENTRIES ARE PREPENDED BELOW THIS LINE -->
 
+## android v3.0.9 — 2026-12-29
+
+Update prompt is now a modal popup on launch (Android/Windows) instead of an easy-to-miss 7s banner — Download / release notes / Later.
+
+
 ## android v3.0.8 — 2026-12-28
 
 Picker polish: smooth Download→Cancel pill morph, arrow-only download animation, instant Cancel→Download. Backend (live): universal Content ID identity across components, IMDb-preferred ratings, orphaned-download rescue + Delete cleanup.
