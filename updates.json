@@ -3,11 +3,11 @@
   "updatedAt": "2026-12-29",
   "platforms": {
     "windows": {
-      "version": "3.0.8",
-      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.8/Moonfin_Windows_v3.0.8.exe",
-      "sha256": "86f237456af4ab26a06f9bd2dd83a5839a01e80768eef188319a00287da6a23c",
-      "date": "2026-12-28",
-      "notes": "chore: release v3.0.8 \u2014 Picker polish: smooth Download\u2192Cancel pill morph, arrow-only download animation, instant Cancel\u2192Download. Backend (live): universal Content ID identity across components, IMDb-preferred ratings, orphaned-download rescue + Delete cleanup."
+      "version": "3.0.9",
+      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.9/Moonfin_Windows_v3.0.9.exe",
+      "sha256": "ef6e01024617bbddd1a0f5cf37ad6d21f2d228b7335299961a0ec13511b8e42f",
+      "date": "2026-12-29",
+      "notes": "chore: release v3.0.9 \u2014 Update prompt is now a modal popup on launch (Android/Windows) instead of an easy-to-miss 7s banner \u2014 Download / release notes / Later."
     },
     "lgtv-webos": {
       "version": null,
