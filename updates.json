@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "platforms": {
     "windows": {
       "version": "3.0.9",
@@ -17,11 +17,11 @@
       "notes": null
     },
     "android": {
-      "version": "3.0.9",
-      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.9/Moonfin_Android_v3.0.9.apk",
-      "sha256": "e6ac30d40054f713960cd43fc9bff0c8ac76a87f781374df0df90bdc90184f42",
-      "date": "2026-12-29",
-      "notes": "Update prompt is now a modal popup on launch (Android/Windows) instead of an easy-to-miss 7s banner \u2014 Download / release notes / Later."
+      "version": "3.0.10",
+      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.10/Moonfin_Android_v3.0.10.apk",
+      "sha256": "add62632545251822b85c8a939d8b7206134751e3984d48d4e7eedd86f2dc51f",
+      "date": "2026-12-30",
+      "notes": "4K badge now resolves compound quality strings (WEBDL-2160p \u2192 4K/ULTRA HD). Backend (live): canonical poster/metadata per Content ID, year-gated matching + wrong-year poster repair."
     },
     "ios": {
       "version": null,

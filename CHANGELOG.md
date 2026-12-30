@@ -5,6 +5,11 @@ Each build run **prepends** its entry here and updates `updates.json` (the manif
 
 <!-- NEW ENTRIES ARE PREPENDED BELOW THIS LINE -->
 
+## android v3.0.10 — 2026-12-30
+
+4K badge now resolves compound quality strings (WEBDL-2160p → 4K/ULTRA HD). Backend (live): canonical poster/metadata per Content ID, year-gated matching + wrong-year poster repair.
+
+
 ## android v3.0.9 — 2026-12-29
 
 Update prompt is now a modal popup on launch (Android/Windows) instead of an easy-to-miss 7s banner — Download / release notes / Later.
