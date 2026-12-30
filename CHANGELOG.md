@@ -5,6 +5,11 @@ Each build run **prepends** its entry here and updates `updates.json` (the manif
 
 <!-- NEW ENTRIES ARE PREPENDED BELOW THIS LINE -->
 
+## android v3.0.11 — 2026-12-30
+
+Update popup no longer gets stuck: 'notified' is only latched after the prompt actually shows (fixes Windows no-popup); cooldown only on successful check.
+
+
 ## android v3.0.10 — 2026-12-30
 
 4K badge now resolves compound quality strings (WEBDL-2160p → 4K/ULTRA HD). Backend (live): canonical poster/metadata per Content ID, year-gated matching + wrong-year poster repair.

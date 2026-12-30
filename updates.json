@@ -17,11 +17,11 @@
       "notes": null
     },
     "android": {
-      "version": "3.0.10",
-      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.10/Moonfin_Android_v3.0.10.apk",
-      "sha256": "add62632545251822b85c8a939d8b7206134751e3984d48d4e7eedd86f2dc51f",
+      "version": "3.0.11",
+      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.11/Moonfin_Android_v3.0.11.apk",
+      "sha256": "1fd952d6412f8805bc40620409c608642bf6a18454913cc1baf4b00ced4e4885",
       "date": "2026-12-30",
-      "notes": "4K badge now resolves compound quality strings (WEBDL-2160p \u2192 4K/ULTRA HD). Backend (live): canonical poster/metadata per Content ID, year-gated matching + wrong-year poster repair."
+      "notes": "Update popup no longer gets stuck: 'notified' is only latched after the prompt actually shows (fixes Windows no-popup); cooldown only on successful check."
     },
     "ios": {
       "version": null,
