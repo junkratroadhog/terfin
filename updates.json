@@ -3,11 +3,11 @@
   "updatedAt": "2026-12-30",
   "platforms": {
     "windows": {
-      "version": "3.0.9",
-      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.9/Moonfin_Windows_v3.0.9.exe",
-      "sha256": "ef6e01024617bbddd1a0f5cf37ad6d21f2d228b7335299961a0ec13511b8e42f",
-      "date": "2026-12-29",
-      "notes": "chore: release v3.0.9 \u2014 Update prompt is now a modal popup on launch (Android/Windows) instead of an easy-to-miss 7s banner \u2014 Download / release notes / Later."
+      "version": "3.0.10",
+      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.10/Moonfin_Windows_v3.0.10.exe",
+      "sha256": "3ccfbb78fee2463c3f2d4df2e499e0a45bfc10e6100aaf5b606e82b64093e3d0",
+      "date": "2026-12-30",
+      "notes": "chore: release v3.0.10 \u2014 4K badge now resolves compound quality strings (WEBDL-2160p \u2192 4K/ULTRA HD). Backend (live): canonical poster/metadata per Content ID, year-gated matching + wrong-year poster repair."
     },
     "lgtv-webos": {
       "version": null,
