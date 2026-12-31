@@ -3,11 +3,11 @@
   "updatedAt": "2026-12-31",
   "platforms": {
     "windows": {
-      "version": "3.0.11",
-      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.11/Moonfin_Windows_v3.0.11.exe",
-      "sha256": "195fe6c9ef6ce95f059fe7348c294b48fdc64cc483e8995a3674be54422e9503",
-      "date": "2026-12-30",
-      "notes": "chore: release v3.0.11 \u2014 Update popup no longer gets stuck: notified is only latched after the prompt actually shows (fixes Windows no-popup); cooldown only on successful check."
+      "version": "3.0.12",
+      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.12/Moonfin_Windows_v3.0.12.exe",
+      "sha256": "9c2506666d96dc86dfd50e5d26b65c17a70c62094a35c7e088284168106c70c3",
+      "date": "2026-12-31",
+      "notes": "chore: release v3.0.12 \u2014 Backend (live): regional titles no longer mis-match to a same-named older film \u2014 year-gated at grab + auto-import, with a Radarr-bypass for titles not on TMDB; finished downloads import headlessly; wrong-year posters/metadata (e.g. Sathyavan) auto-correct to the right film."
     },
     "lgtv-webos": {
       "version": null,
