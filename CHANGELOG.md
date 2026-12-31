@@ -5,6 +5,11 @@ Each build run **prepends** its entry here and updates `updates.json` (the manif
 
 <!-- NEW ENTRIES ARE PREPENDED BELOW THIS LINE -->
 
+## android v3.0.12 — 2026-12-31
+
+Backend (live): regional titles no longer mis-match to a same-named older film — year-gated at grab + auto-import, with a Radarr-bypass for titles not on TMDB; finished downloads import headlessly; wrong-year posters/metadata (e.g. Sathyavan) auto-correct to the right film.
+
+
 ## android v3.0.11 — 2026-12-30
 
 Update popup no longer gets stuck: 'notified' is only latched after the prompt actually shows (fixes Windows no-popup); cooldown only on successful check.

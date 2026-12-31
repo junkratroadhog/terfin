@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "platforms": {
     "windows": {
       "version": "3.0.11",
@@ -17,11 +17,11 @@
       "notes": null
     },
     "android": {
-      "version": "3.0.11",
-      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.11/Moonfin_Android_v3.0.11.apk",
-      "sha256": "1fd952d6412f8805bc40620409c608642bf6a18454913cc1baf4b00ced4e4885",
-      "date": "2026-12-30",
-      "notes": "Update popup no longer gets stuck: 'notified' is only latched after the prompt actually shows (fixes Windows no-popup); cooldown only on successful check."
+      "version": "3.0.12",
+      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.12/Moonfin_Android_v3.0.12.apk",
+      "sha256": "b7338a5a6c1e2db3a0b42224d734cd62167afebe95320fb98d662cad58e081b0",
+      "date": "2026-12-31",
+      "notes": "Backend (live): regional titles no longer mis-match to a same-named older film \u2014 year-gated at grab + auto-import, with a Radarr-bypass for titles not on TMDB; finished downloads import headlessly; wrong-year posters/metadata (e.g. Sathyavan) auto-correct to the right film."
     },
     "ios": {
       "version": null,
