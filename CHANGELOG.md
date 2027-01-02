@@ -5,6 +5,11 @@ Each build run **prepends** its entry here and updates `updates.json` (the manif
 
 <!-- NEW ENTRIES ARE PREPENDED BELOW THIS LINE -->
 
+## android v3.0.14 — 2027-01-02
+
+Update prompt now reliably appears on app launch whenever a newer version is available (and again each launch until you install it) — previously a 24h check throttle could suppress it. Plus the 'unable to retrieve' detail-page fix from 3.0.13.
+
+
 ## android v3.0.13 — 2027-01-02
 
 Fix: 'Unable to retrieve movie' on detail pages no longer appears on a transient hiccup — the app now silently auto-retries failed reads everywhere (not just the discover grid), so a momentary Jellyseerr/TMDB blip recovers on its own.

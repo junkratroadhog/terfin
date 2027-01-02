@@ -17,11 +17,11 @@
       "notes": null
     },
     "android": {
-      "version": "3.0.13",
-      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.13/Moonfin_Android_v3.0.13.apk",
-      "sha256": "61111876731c49d08cba2ae03519cbc597589f6e9a3973887f1a0deea471828d",
+      "version": "3.0.14",
+      "file": "https://github.com/junkratroadhog/terfin/releases/download/v3.0.14/Moonfin_Android_v3.0.14.apk",
+      "sha256": "8501e398a0ea8a9a10dbfc0a26558455716008d790c012e675277c03afed98da",
       "date": "2027-01-02",
-      "notes": "Fix: 'Unable to retrieve movie' on detail pages no longer appears on a transient hiccup \u2014 the app now silently auto-retries failed reads everywhere (not just the discover grid), so a momentary Jellyseerr/TMDB blip recovers on its own."
+      "notes": "Update prompt now reliably appears on app launch whenever a newer version is available (and again each launch until you install it) \u2014 previously a 24h check throttle could suppress it. Plus the 'unable to retrieve' detail-page fix from 3.0.13."
     },
     "ios": {
       "version": null,
