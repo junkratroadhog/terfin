@@ -5,6 +5,11 @@ Each build run **prepends** its entry here and updates `updates.json` (the manif
 
 <!-- NEW ENTRIES ARE PREPENDED BELOW THIS LINE -->
 
+## android v3.0.13 — 2027-01-02
+
+Fix: 'Unable to retrieve movie' on detail pages no longer appears on a transient hiccup — the app now silently auto-retries failed reads everywhere (not just the discover grid), so a momentary Jellyseerr/TMDB blip recovers on its own.
+
+
 ## android v3.0.12 — 2026-12-31
 
 Backend (live): regional titles no longer mis-match to a same-named older film — year-gated at grab + auto-import, with a Radarr-bypass for titles not on TMDB; finished downloads import headlessly; wrong-year posters/metadata (e.g. Sathyavan) auto-correct to the right film.
